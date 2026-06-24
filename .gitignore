@@ -1,0 +1,27 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android/iOS/desktop temporales
+android/.gradle/
+ios/Pods/
+macos/Pods/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs y archivos generados
+*.log
+historico_cache.dat
+reporte_auditoria.txt
